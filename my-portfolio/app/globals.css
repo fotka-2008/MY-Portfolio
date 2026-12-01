@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #f8fcfa;
+  --bg-green-soft: #ecfdf5;
+  --bg-blue-soft: #f0f9ff;
+  --accent-green: #34d399;
+  --accent-blue: #38bdf8;
+  --text-dark: #0f172a;
+  --text-muted: #475569;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+}
